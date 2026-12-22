@@ -1,5 +1,5 @@
 # RPG Lowrider
-
+画面总是被对话框挡住？想看的内容总是被遮住？现在，用 RPG-Lowrider 把对话框往下压一点，看清每一寸该看的内容。
 面向 **RPG Maker MV / MZ（Windows / NW.js 目录式发布）** 的零侵入启动器（原名 DualPaneUI）：不用改每个游戏的 `plugins.js`，不用往游戏目录塞插件文件。启动游戏时通过临时启动壳与 `inject_js_end` 运行时注入 `RPGMakerDualPaneUI`（v1.3.1）。
 
 ## 主要特性
