@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.spec
+build/
+dist/
+cache/
+.build-tmp/
+dualpane-launcher.json
+*.log
