@@ -1545,7 +1545,7 @@ def run_gui(initial_game: Optional[str], config_path: Optional[str]) -> int:
     mode_value_to_label = {value: label for label, value in mode_labels}
 
     root = tk.Tk()
-    root.title(f"RPG Maker DualPaneUI 启动器 v{LAUNCHER_VERSION}")
+    root.title(f"RPG Lowrider v{LAUNCHER_VERSION}")
     root.geometry("700x410")
     root.minsize(620, 360)
     try:
@@ -1580,7 +1580,7 @@ def run_gui(initial_game: Optional[str], config_path: Optional[str]) -> int:
     main = ttk.Frame(root, padding=16)
     main.pack(fill="both", expand=True)
 
-    title = ttk.Label(main, text="RPG Maker 双区 / 下移启动器", font=("Microsoft YaHei UI", 15, "bold"))
+    title = ttk.Label(main, text="RPG Lowrider", font=("Microsoft YaHei UI", 15, "bold"))
     title.pack(anchor="w")
     subtitle = ttk.Label(
         main,

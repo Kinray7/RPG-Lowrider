@@ -1,6 +1,6 @@
-# RPG Maker DualPaneUI 独立启动器
+# RPG Lowrider
 
-面向 **RPG Maker MV / MZ（Windows / NW.js 目录式发布）** 的零侵入启动器：不用改每个游戏的 `plugins.js`，不用往游戏目录塞插件文件。启动游戏时通过临时启动壳与 `inject_js_end` 运行时注入 `RPGMakerDualPaneUI`（v1.3.1）。
+面向 **RPG Maker MV / MZ（Windows / NW.js 目录式发布）** 的零侵入启动器（原名 DualPaneUI）：不用改每个游戏的 `plugins.js`，不用往游戏目录塞插件文件。启动游戏时通过临时启动壳与 `inject_js_end` 运行时注入 `RPGMakerDualPaneUI`（v1.3.1）。
 
 ## 主要特性
 
